@@ -22,14 +22,15 @@ mock_provider "aws" {
 mock_provider "random" {}
 
 variables {
-  backend_image_tag      = "test-backend"
-  django_configuration   = "Staging"
-  django_settings_module = "settings.staging"
-  domain_name            = "nest.owasp.dev"
-  enable_cron_tasks      = false
-  environment            = "staging"
-  frontend_image_tag     = "test-frontend"
-  nestbot_image_tag      = "test-nestbot"
+  backend_image_tag               = "test-backend"
+  create_nestbot_ecr_repositories = true
+  django_configuration            = "Staging"
+  django_settings_module          = "settings.staging"
+  domain_name                     = "nest.owasp.dev"
+  enable_cron_tasks               = false
+  environment                     = "staging"
+  frontend_image_tag              = "test-frontend"
+  nestbot_image_tag               = "test-nestbot"
 }
 
 run "test_nestbot_provisioned_in_staging" {
@@ -98,10 +99,11 @@ run "test_production_defaults_remain_disabled" {
   command = plan
 
   variables {
-    django_configuration   = "Production"
-    django_settings_module = "settings.production"
-    environment            = "production"
-    nestbot_image_tag      = ""
+    create_nestbot_ecr_repositories = false
+    django_configuration            = "Production"
+    django_settings_module          = "settings.production"
+    environment                     = "production"
+    nestbot_image_tag               = ""
   }
 
   assert {
