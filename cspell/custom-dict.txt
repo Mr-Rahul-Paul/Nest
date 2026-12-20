@@ -139,8 +139,6 @@ ephemerals
 euo
 facebookexternalhit
 fdp
-fossology
-fossologyscanner
 fpr
 gamesec
 genai
@@ -206,7 +204,6 @@ nestbot
 ngx
 nohup
 noinput
-nomos
 nosniff
 notab
 nspname
@@ -236,6 +233,7 @@ pypa
 pypoetry
 pyyaml
 quasis
+rahul
 realip
 rediss
 relativedelta
@@ -243,6 +241,7 @@ replicationgroup
 repositorycontributor
 requirepass
 rhysd
+rootfs
 rqworker
 rsc
 rudransh
